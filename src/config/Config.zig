@@ -2776,6 +2776,19 @@ keybind: Keybinds = .{},
 ///    The `macos-icon-ghost-color` and `macos-icon-screen-color`
 ///    configurations are required for this style.
 ///
+/// |Configuration Value|Icon|
+/// |----|----|
+/// |`official`     |<img src="/public/official-icon.png" alt="The official Ghostty icon" width="75" height="75" />|
+/// |`blueprint`    |<img src="/public/blueprint-icon.png" alt="Blueprint icon" width="75" height="75" /> |
+/// |`chalkboard`   |<img src="/public/chalkboard-icon.png" alt="Chalkboard icon" width="75" height="75" /> |
+/// |`microchip`    |<img src="/public/microchip-icon.png" alt="Microchip icon" width="75" height="75" /> |
+/// |`glass`        |<img src="/public/glass-icon.png" alt="Glass icon" width="75" height="75" /> |
+/// |`holographic`  |<img src="/public/holographic-icon.png" alt="Holographic icon" width="75" height="75" /> |
+/// |`paper`        |<img src="/public/paper-icon.png" alt="Paper icon" width="75" height="75" /> |
+/// |`retro`        |<img src="/public/retro-icon.png" alt="Retro icon" width="75" height="75" /> |
+/// |`xray`         |<img src="/public/xray-icon.png" alt="Xray icon" width="75" height="75" /> |
+/// |`custom-style` | Use the official Ghostty icon but with custom styles applied to various layers. The custom styles must be specified using the additional `macos-icon`-prefixed configurations. The `macos-icon-ghost-color` and `macos-icon-screen-color` configurations are required for this style. |
+///
 /// WARNING: The `custom-style` option is _experimental_. We may change
 /// the format of the custom styles in the future. We're still finalizing
 /// the exact layers and customization options that will be available.
@@ -2805,6 +2818,13 @@ keybind: Keybinds = .{},
 ///  * `beige` - A classic 90's computer beige frame.
 ///  * `plastic` - A glossy, dark plastic frame.
 ///  * `chrome` - A shiny chrome frame.
+///
+/// |Configuration Value|Frame|
+/// |----|----|
+/// |`aluminum`|<img src="/public/aluminum-frame.png" alt="Aluminum Frame" width="75" height="75" />|
+/// |`beige`|<img src="/public/beige-frame.png" alt="Beige Frame" width="75" height="75" />|
+/// |`plastic`|<img src="/public/plastic-frame.png" alt="Plastic Frame" width="75" height="75" />|
+/// |`chrome`|<img src="/public/chrome-frame.png" alt="Chrome Frame" width="75" height="75" />|
 ///
 /// Note: This configuration is required when `macos-icon` is set to
 /// `custom-style`.
